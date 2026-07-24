@@ -65,6 +65,8 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:1.1rem 3rem;display:
 .proj-card:hover{transform:translateY(-5px);box-shadow:0 14px 44px rgba(44,31,20,0.11)}
 .proj-top{height:170px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
 .card-postcards{background:linear-gradient(140deg,#E8DFD0 0%,#D4A847 55%,#C4714A 100%)}
+.card-breadwinner{background:linear-gradient(140deg,#2C1F14 0%,#3D9E8C 55%,#D4A847 100%)}
+.card-plsfix{background:linear-gradient(140deg,#2C1F14 0%,#8B7EC8 55%,#E8704A 100%)}
 .card-tiktok{background:linear-gradient(140deg,#1a1a2e 0%,#8B7EC8 60%,#3D9E8C 100%)}
 .card-pat{position:absolute;inset:0;opacity:0.07;background-image:radial-gradient(circle,white 1px,transparent 1px);background-size:18px 18px}
 .card-emoji{font-size:3rem;position:relative;z-index:2;filter:drop-shadow(0 4px 14px rgba(0,0,0,0.18))}
@@ -96,7 +98,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:1.1rem 3rem;display:
 .c-link.primary{background:var(--terracotta);color:white;border-color:var(--terracotta)}
 .c-link.primary:hover{background:var(--rust);border-color:var(--rust)}
 .c-icon{width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0}
-.ci-li{background:rgba(255,255,255,0.2)}.ci-tt{background:rgba(44,31,20,0.08)}.ci-gh{background:rgba(139,126,200,0.12)}
+.ci-li{background:rgba(255,255,255,0.2)}.ci-tt{background:rgba(44,31,20,0.08)}.ci-gh{background:rgba(139,126,200,0.12)}.ci-ig{background:rgba(232,112,74,0.12)}
 
 footer{padding:2rem 3rem;text-align:center;font-size:0.75rem;color:var(--mid-brown);border-top:1px solid var(--sand);letter-spacing:0.06em}
 
@@ -125,13 +127,16 @@ footer{padding:2rem 3rem;text-align:center;font-size:0.75rem;color:var(--mid-bro
 </nav>
 
 <div class="social-bar">
-  <a class="social-icon" href="https://www.linkedin.com/in/elishba-imtiaz/" target="_blank" title="LinkedIn">
+  <a class="social-icon" href="https://www.linkedin.com/in/elishba-imtiaz/" target="_blank" rel="noopener noreferrer" title="LinkedIn">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="3"/><line x1="8" y1="11" x2="8" y2="17"/><line x1="8" y1="7" x2="8" y2="8"/><path d="M12 17v-6"/><path d="M16 17v-4a2 2 0 0 0-4 0"/></svg>
   </a>
-  <a class="social-icon" href="https://www.tiktok.com/@elishbamahar?_r=1&_t=ZP-95ncsp9lEyd" target="_blank" title="TikTok">
+  <a class="social-icon" href="https://www.tiktok.com/@elishbamahar?_r=1&_t=ZP-98JB9ZuuiQ3" target="_blank" rel="noopener noreferrer" title="TikTok">
     <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.17 8.17 0 0 0 4.78 1.52V6.78a4.85 4.85 0 0 1-1.01-.09z"/></svg>
   </a>
-  <a class="social-icon" href="https://github.com/elishba-imtiaz" target="_blank" title="GitHub">
+  <a class="social-icon" href="https://www.instagram.com/elishbamahar?igsh=YzBnNTZoZjBscDVm&utm_source=qr" target="_blank" rel="noopener noreferrer" title="Instagram">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+  </a>
+  <a class="social-icon" href="https://github.com/elishba-imtiaz" target="_blank" rel="noopener noreferrer" title="GitHub">
     <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.17 6.839 9.49.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.604-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.464-1.11-1.464-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0 1 12 6.836c.85.004 1.705.115 2.504.337 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.202 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.578.688.48C19.138 20.167 22 16.418 22 12c0-5.523-4.477-10-10-10z"/></svg>
   </a>
 </div>
@@ -152,7 +157,7 @@ footer{padding:2rem 3rem;text-align:center;font-size:0.75rem;color:var(--mid-bro
       </div>
       <p class="bio">I don't wait for permission to build. I ship things, learn by doing, and find the fastest path from idea to real. Here's proof.</p>
       <div class="cta">
-        <a href="https://www.linkedin.com/in/elishba-imtiaz/" target="_blank" class="btn-p">Connect on LinkedIn ↗</a>
+        <a href="https://www.linkedin.com/in/elishba-imtiaz/" target="_blank" rel="noopener noreferrer" class="btn-p">Connect on LinkedIn ↗</a>
         <a href="#about" class="btn-g">About me</a>
       </div>
     </div>
@@ -168,21 +173,39 @@ footer{padding:2rem 3rem;text-align:center;font-size:0.75rem;color:var(--mid-bro
   <div class="hero-projects">
     <p class="proj-label">Things I've shipped</p>
     <div class="proj-grid">
-      <a href="https://elishba-imtiaz.github.io/before-i-go" target="_blank" class="proj-card">
+      <a href="https://elishba-imtiaz.github.io/before-i-go" target="_blank" rel="noopener noreferrer" class="proj-card">
         <div class="proj-top card-postcards"><div class="card-pat"></div><span class="card-emoji">✉️</span></div>
         <div class="proj-body">
           <p class="proj-tag">Built with Claude · Live</p>
           <h3 class="proj-title">Before I Go</h3>
-          <p class="proj-desc">Saying goodbye shouldn't mean typing the same heartfelt message 60 times. Narrate once, send as a beautiful digital postcard to everyone at once. Born from MBA graduation goodbyes.</p>
+          <p class="proj-desc">I wanted to send heartfelt goodbye messages to all my friends before graduation. A voice note felt like the easiest way to do it — but I wanted it a little more polished and clean, still in my voice. So I built it with the Anthropic API: narrate once, and it turns into postcards sent to everyone.</p>
           <span class="proj-link">Visit site <span class="arrow">→</span></span>
         </div>
       </a>
-      <a href="https://www.tiktok.com/@elishbamahar?_r=1&_t=ZP-95ncsp9lEyd" target="_blank" class="proj-card">
+      <a href="https://breadwinner-ten.vercel.app/" target="_blank" rel="noopener noreferrer" class="proj-card">
+        <div class="proj-top card-breadwinner"><div class="card-pat"></div><span class="card-emoji">💼</span></div>
+        <div class="proj-body">
+          <p class="proj-tag">Built with Claude Code · Live</p>
+          <h3 class="proj-title">Breadwinner</h3>
+          <p class="proj-desc">I noticed a lot of companies — especially in Pakistan — weren't posting roles on LinkedIn, so I kept missing openings. I wanted everything in one place, so I built my own platform that tracks applications from the moment a role goes live all the way through submission.</p>
+          <span class="proj-link">Visit site <span class="arrow">→</span></span>
+        </div>
+      </a>
+      <a href="https://pls-fix.vercel.app/" target="_blank" rel="noopener noreferrer" class="proj-card">
+        <div class="proj-top card-plsfix"><div class="card-pat"></div><span class="card-emoji">🤝</span></div>
+        <div class="proj-body">
+          <p class="proj-tag">Built with Claude · Live</p>
+          <h3 class="proj-title">Pls Fix</h3>
+          <p class="proj-desc">Consulting recruiting runs on referrals and relationships, not job postings — so my job tracker didn't fit. Pls Fix tracks every outreach, follow-up, and case-prep conversation with target firms across the Gulf and Pakistan, so nothing falls through the cracks.</p>
+          <span class="proj-link">Visit site <span class="arrow">→</span></span>
+        </div>
+      </a>
+      <a href="https://www.tiktok.com/@elishbamahar?_r=1&_t=ZP-98JB9ZuuiQ3" target="_blank" rel="noopener noreferrer" class="proj-card">
         <div class="proj-top card-tiktok"><div class="card-pat"></div><span class="card-emoji">🎬</span></div>
         <div class="proj-body">
-          <p class="proj-tag">Creator · Ongoing</p>
+          <p class="proj-tag">Creator · 45 on TikTok · 184 on Instagram</p>
           <h3 class="proj-title">Finding my voice</h3>
-          <p class="proj-desc">Documenting experiences and pushing creative boundaries. TikTok is where I practice the discipline of making — because showing up consistently is itself a skill.</p>
+          <p class="proj-desc">Documenting experiences and pushing creative boundaries. TikTok and Instagram are where I practice the discipline of making — because showing up consistently is itself a skill.</p>
           <span class="proj-link">Watch on TikTok <span class="arrow">→</span></span>
         </div>
       </a>
@@ -208,17 +231,22 @@ footer{padding:2rem 3rem;text-align:center;font-size:0.75rem;color:var(--mid-bro
     <h2 class="s-title">Find me here</h2>
     <p class="s-sub">Best way to reach me is LinkedIn — always happy to connect.</p>
     <div class="contact-row">
-      <a href="https://www.linkedin.com/in/elishba-imtiaz/" target="_blank" class="c-link primary">
+      <a href="https://www.linkedin.com/in/elishba-imtiaz/" target="_blank" rel="noopener noreferrer" class="c-link primary">
         <div class="c-icon ci-li">
           <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="15" height="15"><rect x="2" y="2" width="20" height="20" rx="3"/><line x1="8" y1="11" x2="8" y2="17"/><line x1="8" y1="7" x2="8" y2="8"/><path d="M12 17v-6"/><path d="M16 17v-4a2 2 0 0 0-4 0"/></svg>
         </div>LinkedIn ↗
       </a>
-      <a href="https://www.tiktok.com/@elishbamahar?_r=1&_t=ZP-95ncsp9lEyd" target="_blank" class="c-link">
+      <a href="https://www.tiktok.com/@elishbamahar?_r=1&_t=ZP-98JB9ZuuiQ3" target="_blank" rel="noopener noreferrer" class="c-link">
         <div class="c-icon ci-tt">
           <svg viewBox="0 0 24 24" fill="var(--deep-brown)" width="15" height="15"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.17 8.17 0 0 0 4.78 1.52V6.78a4.85 4.85 0 0 1-1.01-.09z"/></svg>
         </div>TikTok
       </a>
-      <a href="https://github.com/elishba-imtiaz" target="_blank" class="c-link">
+      <a href="https://www.instagram.com/elishbamahar?igsh=YzBnNTZoZjBscDVm&utm_source=qr" target="_blank" rel="noopener noreferrer" class="c-link">
+        <div class="c-icon ci-ig">
+          <svg viewBox="0 0 24 24" fill="none" stroke="var(--rust)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" width="15" height="15"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        </div>Instagram
+      </a>
+      <a href="https://github.com/elishba-imtiaz" target="_blank" rel="noopener noreferrer" class="c-link">
         <div class="c-icon ci-gh">
           <svg viewBox="0 0 24 24" fill="var(--lavender-pop)" width="15" height="15"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.17 6.839 9.49.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.604-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.464-1.11-1.464-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0 1 12 6.836c.85.004 1.705.115 2.504.337 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.202 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.578.688.48C19.138 20.167 22 16.418 22 12c0-5.523-4.477-10-10-10z"/></svg>
         </div>GitHub
